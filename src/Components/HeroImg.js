@@ -15,7 +15,7 @@ const HeroImg = () => {
         {/* <p>FRONT-END DEVELOPER</p> */}
         <p>Welcome to my portfolio !</p>
         <div className="buttons">
-            <Link to = "https://drive.google.com/file/d/1qHVJhMwUeeXJmMb1AsEnyjiS7h5duZem/view?usp=sharing" target="_blank" className="btn">RESUME ></Link>
+            <Link to = "https://drive.google.com/file/d/1wf6UpvTGDNrP_rL9uerwbp2TzIWfY-8I/view?usp=sharing" target="_blank" className="btn">RESUME ></Link>
             <Link to = "/contact" className="btn btn-light">LET'S TALK</Link>
         </div>
       </div>

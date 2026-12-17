@@ -17,13 +17,15 @@
     /* background:#1a1919; */
     background-color: rgb(34, 33, 33);
     padding: 1.2rem 1rem;
-    box-shadow: 8px 8px 7px rgba(110, 29, 241, 0.986);
+    box-shadow: 0 5px 15px rgba(110, 29, 241, 0.986);
     border-radius: 2rem;
     border: 1px solid white;
+    margin-bottom: 2rem;
 }
 
 .project-card:hover{
     transform: scale(105%);
+    transition: all 0.3s ease-in;
 }
 .project-card img {
     width: 100%;
