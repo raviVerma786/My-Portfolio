@@ -8,7 +8,7 @@ const Education = () => {
         <div className="educationContent">
             <div className="btech">
                 <h2>Graduation</h2>
-                 <p>I'm a final year B.Tech student with Information Technology stream in <strong>Harcourt Butler Technical University, Kanpur</strong>. My overall CGPA is <strong>8.5</strong> till 6th semester.</p>
+                 <p>I have completed my B.Tech in Information Technology from <strong>Harcourt Butler Technical University, Kanpur</strong> (2020 - 2024) with a CGPA of <strong>8.64</strong>.</p>
             </div>
             <div className="intermediate">
                 <h2>Intermediate</h2>
@@ -16,7 +16,7 @@ const Education = () => {
             </div>
             <div className="highschool">
                 <h2>Highschool</h2>
-                <p>I have comleted my highschool from <strong>Shri Shiv Shankar Singh Public Higher Secondary School, Maharajganj </strong>and scored <strong>91.2% </strong>aggregate percentage.</p>
+                <p>I have completed my highschool from <strong>Shri Shiv Shankar Singh Public Higher Secondary School, Maharajganj </strong>and scored <strong>91.2% </strong>aggregate percentage.</p>
             </div>
         </div>
     </div>

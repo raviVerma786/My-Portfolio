@@ -8,7 +8,7 @@ const Contact = () => {
   return (
     <div>
       <Navbar/>
-      <HeroImg2 heading="CONTACT ME" text="I am open to talk regarding internships or full time opportunities."/>
+      <HeroImg2 heading="CONTACT ME" text="I am open to talk regarding full time opportunities in data science and machine learning."/>
       <Form/>
       <Footer/>
     </div>

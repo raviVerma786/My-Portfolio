@@ -4,13 +4,27 @@ import pro3 from "../Images/project3.png";
 import pro4 from "../Images/project4.png";
 import pro5 from "../Images/project5.png";
 import pro6 from "../Images/project6.png";
+import pro7 from "../Images/project7.png";
+import pro8 from "../Images/project8.png";
 
 const WorkCardData = [
+    {
+        imgsrc : pro7,
+        title : "Customer Churn Prediction",
+        view: "https://customer-churn-prediction-my-app.streamlit.app/",
+        source: "https://github.com/raviVerma786/customer-churn-prediction-system"
+    },
+    {
+        imgsrc : pro8,
+        title : "Food Delivery ETA Predictor",
+        view: "https://delivery-eta.onrender.com/",
+        source: "https://github.com/raviVerma786/food-delivery-eta"
+    },
     {
         imgsrc : pro4,
         title : "My Portfolio",
         view: "/",
-        source: "https://github.com/raviVerma786/Textutils"
+        source: "https://github.com/raviVerma786/My-Portfolio"
     },
     {
         imgsrc : pro1,
@@ -38,7 +52,7 @@ const WorkCardData = [
     },
     {
         imgsrc : pro6,
-        title : "Web Meeting",
+        title : "Budget Management",
         view: "https://raviverma786.github.io/Budget-Management/",
         source: "https://github.com/raviVerma786/Budget-Management"
     }

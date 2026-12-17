@@ -1,0 +1,74 @@
+.experienceContainer{
+    width: 100%;
+}
+
+.experienceContainer h1{
+    color: white;
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.experienceContent{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1.3rem;
+    margin: 0 2rem;
+}
+
+.experienceCard{
+    color: white;
+    border: 1px solid white;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    box-shadow: 3px 5px 10px rgba(110, 29, 241, 0.986);
+    line-height: 1.4rem;
+}
+
+.experienceCard:hover{
+    transform: scale(102%);
+    transition: 0.2s;
+}
+
+.experienceHeader, .experienceSubHeader{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.3rem 1rem;
+}
+
+.experienceHeader h2{
+    font-size: 1.3rem;
+}
+
+.experienceDates{
+    color: yellow;
+    font-weight: 600;
+}
+
+.experienceSubHeader{
+    margin: 0.4rem 0 1rem;
+    font-style: italic;
+    color: #ccc;
+}
+
+.experienceSubHeader h3{
+    font-size: 1.05rem;
+    font-weight: 400;
+}
+
+.experienceCard ul li{
+    list-style: disc;
+    margin-left: 1.2rem;
+    margin-bottom: 0.6rem;
+}
+
+@media screen and (max-width:750px) {
+    .experienceContent{
+        grid-template-columns: 1fr;
+    }
+
+    .experienceCard:hover{
+        transform: none;
+    }
+}

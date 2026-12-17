@@ -32,12 +32,12 @@ const Form = () => {
           <article className="contact_option">
             <MdOutlineEmail className="contact_option-icon" style={{color:"white"}}/>
             <h4>Email</h4>
-            <Link to = "mailto:vravi084@gmail.com" target="_blank" style={{color:"yellow"}}>Send a messege</Link>
+            <Link to = "mailto:vravi084@gmail.com" target="_blank" style={{color:"yellow"}}>Send a message</Link>
           </article>
           <article className="contact_option">
             <BsWhatsapp className="contact_option-icon" style={{color:"white"}}/>
             <h4>WhatsApp</h4>
-            <Link to = "https://wa.me/+919161621334" target="_blank" style={{color:"yellow"}}>Send a messege</Link>
+            <Link to = "https://wa.me/+919161621334" target="_blank" style={{color:"yellow"}}>Send a message</Link>
           </article>
         </div>
 
@@ -45,8 +45,8 @@ const Form = () => {
           <form ref = {form} onSubmit={sendEmail}>
             <input type="text" name="name" placeholder="Your Full Name" required/>
             <input type="email" name="email" placeholder="Your Email" required />
-            <textarea name="messege" rows="6" placeholder="Your Messege" required></textarea>
-            <button type="submit" className="btn"> Send Messege </button>
+            <textarea name="messege" rows="6" placeholder="Your Message" required></textarea>
+            <button type="submit" className="btn"> Send Message </button>
 
           </form>
       </div>

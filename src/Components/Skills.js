@@ -1,29 +1,43 @@
 import "./SkillsStyle.css";
 import React from 'react'
 
+const skillGroups = [
+  {
+    title: "Data & ML Libraries",
+    skills: ["Pandas", "NumPy", "SciPy", "Matplotlib", "Seaborn", "Plotly", "Scikit-learn", "XGBoost", "LightGBM", "SHAP"]
+  },
+  {
+    title: "Languages",
+    skills: ["Python", "SQL", "C++", "JavaScript", "HTML/CSS"]
+  },
+  {
+    title: "Modeling & GenAI",
+    skills: ["Machine Learning", "NLP", "LLM Fine-Tuning & Evaluation", "RAG", "Prompt Engineering"]
+  },
+  {
+    title: "Cloud & Tools",
+    skills: ["AWS S3", "Firebase", "Docker", "Flask", "Streamlit Cloud", "Git/GitHub", "Google Cloud Workstation"]
+  },
+  {
+    title: "Development & Fundamentals",
+    skills: ["React.js", "Node.js", "Bootstrap", "Data Structures & Algorithms", "OOP", "DBMS", "OS"]
+  }
+];
+
 const Skills = () => {
   return (
-    <div >
+    <div>
         <h1 id="skillHeading">SKILLS</h1>
-        <div className="skillsContainer">
-            <div className="skill">C++</div>
-            <div className="skill">Data Structures</div>
-            <div className="skill">Algorithms</div>
-            <div className="skill">Problem Solving</div>
-            <div className="skill">OOPs</div>
-            <div className="skill">HTML</div>
-            <div className="skill">CSS</div>
-            <div className="skill">Bootstrap</div>
-            <div className="skill">Tailwind</div>
-            <div className="skill">Javascript</div>
-            <div className="skill">ReactJS</div>
-            <div className="skill">Node.js</div>
-            <div className="skill">Express.js</div>
-            <div className="skill">MongoDB</div>
-            <div className="skill">Git/Github</div>
-            <div className="skill">DBMS</div>
-            <div className="skill">MySQL</div>
-        </div>
+        {skillGroups.map((group) => (
+          <div className="skillGroup" key={group.title}>
+            <h2 className="skillGroupTitle">{group.title}</h2>
+            <div className="skillsContainer">
+              {group.skills.map((skill) => (
+                <div className="skill" key={skill}>{skill}</div>
+              ))}
+            </div>
+          </div>
+        ))}
     </div>
   )
 }

@@ -10,7 +10,7 @@ const Footer = () => {
       <div className="footer-container">
         <div className="left">
           <div className="location">
-            h<FaHome size = {20} style={{color:"white", 
+            <FaHome size = {20} style={{color:"white", 
             marginRight:"2rem"}}/>
             <div>
               <p>Satbharia, Maharajganj,</p>
@@ -31,7 +31,7 @@ const Footer = () => {
             {/* <h4>About Me</h4>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet laudantium consequuntur molestiae iusto quod nihil at mod</p> */}
             <h4>Coding Profiles</h4>
-            <p>I have solved more than 1500 problems across different platforms which shows my knowledge in DSA and my ability in problem solving.</p>
+            <p>I have solved 1300+ problems on LeetCode (top 8% globally) and 970+ on GeeksforGeeks, which shows my knowledge in DSA and my ability in problem solving.</p>
           </div>
           <div className="coding-profile">
           <Link to={"https://leetcode.com/ravi_verma786/"} target='_blank'>
