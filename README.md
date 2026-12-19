@@ -1,70 +1,84 @@
-# Getting Started with Create React App
+# Ravi Verma | Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+My personal portfolio website, built with React. It introduces me, shows my work experience, projects and skills, and lets visitors get in touch.
 
-## Available Scripts
+**Live site:** https://chimerical-kulfi-958af5.netlify.app/
 
-In the project directory, you can run:
+![Home page of the portfolio](src/Images/project4.png)
 
-### `npm start`
+## What's on the site
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Page | What it shows |
+|---|---|
+| **Home** | A short introduction, a button to open my resume, and a button to get in touch |
+| **Projects** | A card for each project, with links to the live app and its source code |
+| **About** | My professional summary, work experience, education and skills |
+| **Contact** | Email and WhatsApp links, and a contact form that sends messages through EmailJS |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Every page ends with a footer that has my coding profiles (LeetCode, GeeksforGeeks, Coding Ninjas) and social links.
 
-### `npm test`
+## Featured projects
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Customer Churn Prediction**: predicts which telecom customers are likely to leave. It uses XGBoost (about 0.83 ROC-AUC) with SHAP explanations, in an interactive Streamlit dashboard.
+  [Live app](https://customer-churn-prediction-my-app.streamlit.app/) · [Code](https://github.com/raviVerma786/customer-churn-prediction-system)
+- **Food Delivery ETA Predictor**: predicts how long a food delivery will take, using a leak-proof scikit-learn pipeline. Gradient Boosting gets within 3.6 minutes on average (R² 0.91).
+  [Live app](https://delivery-eta.onrender.com/) · [Code](https://github.com/raviVerma786/food-delivery-eta)
 
-### `npm run build`
+All projects are on the site's **Projects** page.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Built with
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- [React 18](https://react.dev/), set up with Create React App
+- [React Router](https://reactrouter.com/) for moving between pages
+- [EmailJS](https://www.emailjs.com/) for the contact form
+- [React Icons](https://react-icons.github.io/react-icons/) for the icons
+- Plain CSS, with one stylesheet per component
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Run it on your computer
 
-### `npm run eject`
+You need [Node.js](https://nodejs.org/) installed. In the project folder, run:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Then open http://localhost:3000. The page reloads when you change a file.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Build and deploy
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm run build
+```
 
-## Learn More
+This creates a `build` folder with the finished site. The site is hosted on Netlify: either upload the `build` folder on the site's **Deploys** page, or link this repository in Netlify with the build command `npm run build` and the publish directory `build`, so every push to `main` goes live automatically.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The file `public/_redirects` tells Netlify to serve the app for every address, so pages like `/about` also work when opened directly or refreshed.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Where to change the content
 
-### Code Splitting
+| To change | Edit this file |
+|---|---|
+| Projects | `src/Components/WorkCardData.js` (screenshots go in `src/Images`) |
+| Work experience | `src/Components/Experience.js` |
+| Education | `src/Components/Education.js` |
+| Skills | `src/Components/Skills.js` |
+| Summary ("Who am I?") | `src/Components/AboutContent.js` |
+| Resume link | `src/Components/HeroImg.js` |
+| Footer and contact details | `src/Components/Footer.js` and `src/Components/Form.js` |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Project structure
 
-### Analyzing the Bundle Size
+```
+public/           index.html, icons and the Netlify _redirects file
+src/
+  App.js          the routes for the four pages
+  Routes/         the pages: Home, Project, About and Contact
+  Components/     the sections of each page, each with its own CSS file
+  Images/         project screenshots and other pictures
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Contact
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- LinkedIn: https://www.linkedin.com/in/ravi-verma-708926164/
+- GitHub: https://github.com/raviVerma786
